@@ -1,7 +1,8 @@
-# ── Virtual environments ────────────────────────────────────────────────────────
-venv/
-env/
-.env/
-.venv/
-ENV/
-.env
+    # ── Virtual environments ────────────────────────────────────────────────────────
+    venv/
+    env/
+    .env/
+    .venv/
+    ENV/
+    .env
+    node_modules
